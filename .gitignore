@@ -166,3 +166,11 @@ site/landscape-logos-*.bin
 site/playground/dist/
 site/playground-map.json
 site/playground-licenses.txt
+
+*.bin
+*.safetensors
+*.pt
+*.onnx
+data/*.parquet
+data/*.csv
+models/
